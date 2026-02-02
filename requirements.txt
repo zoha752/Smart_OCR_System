@@ -1,0 +1,17 @@
+# Smart OCR System - General Requirements
+# This file contains common dependencies for all versions
+# For specific OCR engines, see:
+# - requirements_easyocr.txt
+# - requirements_tesseract.txt
+# - requirements_paddleocr.txt
+
+# Core dependencies (required for all versions)
+opencv-python>=4.8.0
+pillow>=10.0.0
+gradio>=4.0.0
+numpy>=1.24.0
+
+# Choose ONE of the following OCR engines:
+# easyocr>=1.7.0          # For Smart_OCR.py
+# pytesseract>=0.3.10     # For Smart_tesseractOCR.py (also requires Tesseract engine)
+# paddleocr>=2.7.0        # For Smart_PaddleOCR.py
